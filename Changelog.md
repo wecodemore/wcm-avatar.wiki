@@ -1,0 +1,1 @@
+Please see the [Releases](../../releases) for a full list of changes.
