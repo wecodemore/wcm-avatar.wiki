@@ -1,1 +1,1 @@
-Please see the subpages for detailed information
+Please see the **subpages in the right menu** for detailed information
