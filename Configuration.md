@@ -20,7 +20,7 @@ of the original arguments that can be retrieved via the
 `get_avatar_data()` function.
 
 ```php
-add_filter( 'wcm.avatar.size', [
+add_filter( 'wcm.avatar.args', [
 	// Default get_avatar_data() args:
 	'size'          => 96,
 	'height'        => null,
