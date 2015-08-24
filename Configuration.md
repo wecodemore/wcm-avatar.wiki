@@ -20,7 +20,7 @@ To **disable custom avatars** use the following filter. The output of
 the `get_avatar()` function will be overriden per default.
 
 ```php
-add_filter( 'wcm.avatar.enable_custom_avatar', '__return_true' );
+add_filter( 'wcm.avatar.enable_custom_avatar', '__return_false' );
 ```
 
 To **customize the output** of the `get_avatar()` function, use the
