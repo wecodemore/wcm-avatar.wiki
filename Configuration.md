@@ -1,3 +1,12 @@
+To **edit the meta key** that is used to save and retrieve the user ID, use
+the following filter. The default is `user_avatar`.
+
+```php
+add_filter( 'wcm.avatar.meta_key', function( $key )
+{
+	return 'user_photo';
+} );
+```
 
 To **enable the additional custom column** in the admin UI user list table,
 use the following filter. Use this filter if you want to see both the users
