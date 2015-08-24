@@ -56,7 +56,16 @@ To set a different allowed maximum file size/ dimension than the default
 value of `1024`, use the following filter:
 
 ```php
-add_filter( 'wcm.avatar.size_max', function( $limit ) {
+add_filter( 'wcm.avatar.size.max', function( $max ) {
 	return 2048;
+} );
+```
+
+To set a different required minimum file size/ dimension than the default
+value of `32`, use the following filter:
+
+```php
+add_filter( 'wcm.avatar.size.min', function( $min ) {
+	return 128;
 } );
 ```
